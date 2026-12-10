@@ -22,11 +22,11 @@
 ### Languages
 - HTML5
 - CSS3
-- C++
+- N8N
 - JavaScript
 - Python
 - SQL
-- C# *(Learning)*
+  
 
 ### Frontend
 - Tailwind CSS
