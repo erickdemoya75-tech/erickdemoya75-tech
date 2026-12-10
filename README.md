@@ -69,3 +69,4 @@
 ## 📫 Contact
 
 - GitHub: https://github.com/erickdemoya75-tech
+- linkedin: www.linkedin.com/in/erick-slushii
